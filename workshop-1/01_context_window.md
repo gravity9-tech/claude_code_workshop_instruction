@@ -105,11 +105,15 @@ The **status line** is a customizable bar at the bottom of Claude Code that show
 
 Run the following to set up a multi-line status line that shows git info on the first line and a color-coded context bar on the second:
 
+**Mac system:**
 ```bash
 mkdir -p ~/.claude
 ```
 
 Create `~/.claude/statusline.sh`:
+
+**Windows system:**
+Create file in your home folder%USERPROFILE%/.claude/statusline.sh. You can open this folder either by opening  the run dialog (win+r) and pasting %USERPROFILE%/.claudetyping cd ~ in power shell. 
 
 ```bash
 #!/bin/bash

@@ -7,10 +7,12 @@ A hands-on workshop for developers learning Claude Code. You'll go from understa
 ## Prerequisites
 
 - Claude Code installed and authenticated
+- Add `claude` to the system PATH
 - `gh` CLI installed and authenticated (`gh auth login`)
 - Node.js 18+ (for MCP servers)
 - Jira Cloud account with project access
 - A project repository to work in
+- Install python version 3.12
 
 ## Workshop Modules
 
